@@ -171,7 +171,7 @@ export const translations = {
     },
     story: {
       eyebrow: "Our Story",
-      title: "From Minas Gerais to Burnaby.",
+      title: "From Minas Gerais to British Columbia",
       body: "It all started in our grandmother's kitchen in a small town in Minas. We brought the recipes, the seasonings and the warm Mineiro hospitality to Canada. Every dish is a memory, a story and an invitation to sit at our table.",
       cta: "Read our journey",
     },
