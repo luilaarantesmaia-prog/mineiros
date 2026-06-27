@@ -52,7 +52,7 @@ html, body, #root {
 
 body { margin: 0; }
 
-.font-display { font-family: 'Playfair Display', Georgia, serif; }
+.font-display { font-family: 'Playfair Display', Georgia, serif; text-transform: uppercase; }
 .font-body    { font-family: 'Lato', sans-serif; }
 .font-ui      { font-family: 'Montserrat', sans-serif; }
 
