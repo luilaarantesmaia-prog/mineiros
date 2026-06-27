@@ -13,10 +13,10 @@ import {
 } from "../components/ui/tabs";
 
 const HERO_SLIDES = [
-  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/zmcrivof_IMG_5176%20Small.jpeg", alt: "Feijoada Mineiros" },
-  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/xo1xzbpo_IMG_5221%20Small.jpeg", alt: "Coxinha & Kibe com Guaraná" },
-  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/8ouf0532_IMG_9074%20%281%29%20Small.jpeg", alt: "Mesa de pratos brasileiros" },
-  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/suj0lkxt_IMG_9839%20Small.jpeg", alt: "Salgadinhos artesanais" },
+  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/7bcz1h2o_1.jpg", alt: "Mesa completa de pratos brasileiros" },
+  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/4bxg9taf_2.jpg", alt: "Coxinha e kibe com Guaraná" },
+  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/5wycberz_3.jpg", alt: "Feijoada completa" },
+  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/fbp1r606_4.jpg", alt: "Coxinha recheada" },
 ];
 
 const STORY_IMG =
