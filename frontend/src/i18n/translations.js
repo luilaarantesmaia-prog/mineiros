@@ -27,7 +27,7 @@ export const translations = {
     },
     hero: {
       kicker: "Autêntica cozinha mineira em Burnaby",
-      title: "Um pedaço de Minas Gerais no seu prato.",
+      title: "Um pedaço de Minas Gerais pertinho de Vancouver",
       subtitle: "Buffet por tamanho, à la carte, mercado brasileiro e delivery — feito com carinho desde 2018.",
       ctaOrder: "Pedir Online",
       ctaMenu: "Ver Cardápio",
