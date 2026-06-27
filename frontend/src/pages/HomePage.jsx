@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Truck, ChefHat, Utensils, Wallet } from "lucide-react";
 import { useLang } from "../i18n/LangContext";
@@ -12,22 +12,63 @@ import {
   TabsTrigger,
 } from "../components/ui/tabs";
 
-const HERO_IMG =
-  "https://images.unsplash.com/photo-1604908554007-9eb0ad99d8a0?auto=format&fit=crop&w=1600&q=80";
+const HERO_SLIDES = [
+  { src: "https://images.unsplash.com/photo-1604908554007-9eb0ad99d8a0?auto=format&fit=crop&w=1800&q=80", alt: "Rabo de Boi" },
+  { src: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=1800&q=80", alt: "Feijoada" },
+  { src: "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1800&q=80", alt: "Picanha" },
+  { src: "https://images.unsplash.com/photo-1559141680-d0bd7bc5af84?auto=format&fit=crop&w=1800&q=80", alt: "Pão de Queijo" },
+  { src: "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=1800&q=80", alt: "Coxinha" },
+  { src: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1800&q=80", alt: "Pudim" },
+];
+
 const STORY_IMG =
   "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80";
 const GROCERY_IMG =
   "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=80";
 
+const HeroCarousel = () => {
+  const [active, setActive] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setActive((i) => (i + 1) % HERO_SLIDES.length), 4500);
+    return () => clearInterval(id);
+  }, []);
+  return (
+    <div className="absolute inset-0" data-testid="hero-carousel">
+      {HERO_SLIDES.map((s, i) => (
+        <img
+          key={s.src}
+          src={s.src}
+          alt={s.alt}
+          loading={i === 0 ? "eager" : "lazy"}
+          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[1600ms] ease-in-out ${
+            i === active ? "opacity-80" : "opacity-0"
+          }`}
+        />
+      ))}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#1B4332] via-[#2D6A4F]/85 to-[#2D6A4F]/40" />
+      <div className="absolute inset-0 mn-grain opacity-40" />
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-2 lg:left-auto lg:right-8 lg:translate-x-0">
+        {HERO_SLIDES.map((s, i) => (
+          <button
+            key={s.src}
+            data-testid={`hero-dot-${i}`}
+            onClick={() => setActive(i)}
+            aria-label={`Slide ${i + 1}`}
+            className={`h-1.5 rounded-full transition-all duration-500 ${
+              i === active ? "w-8 bg-[#F4A261]" : "w-2.5 bg-white/40 hover:bg-white/70"
+            }`}
+          />
+        ))}
+      </div>
+    </div>
+  );
+};
+
 const Hero = () => {
   const { t } = useLang();
   return (
     <section data-testid="home-hero" className="relative isolate overflow-hidden bg-[#1B4332]">
-      <div className="absolute inset-0">
-        <img src={HERO_IMG} alt="Brazilian feast" className="h-full w-full object-cover opacity-80" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1B4332] via-[#2D6A4F]/85 to-[#2D6A4F]/40" />
-        <div className="absolute inset-0 mn-grain opacity-40" />
-      </div>
+      <HeroCarousel />
       <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:py-32 lg:px-8">
         <div className="max-w-3xl text-[#FDF6EC] mn-fade-up">
           <div className="flex flex-wrap items-center gap-3">
