@@ -26,22 +26,34 @@ export const MENU = {
   mains: [
     { id: "feijoada", img: IMG.feijoada, price: 18.9, popular: true,
       name: { pt: "Feijoada Completa", en: "Feijoada (Black Bean Stew)" },
-      desc: { pt: "Feijão preto com carnes defumadas, arroz, couve, farofa e laranja.", en: "Black beans with smoked meats, rice, collard greens, farofa and orange." } },
-    { id: "picanha", img: IMG.picanha, price: 26.5, popular: true,
-      name: { pt: "Picanha na Chapa", en: "Picanha on the Grill" },
-      desc: { pt: "Picanha grelhada com arroz, feijão tropeiro e vinagrete.", en: "Grilled picanha with rice, tropeiro beans and vinaigrette." } },
-    { id: "stroganoff", img: IMG.stroganoff, price: 16.9,
+      desc: {
+        pt: "Feijão preto cozido lentamente com costelinha, paio e linguiça defumada. Servida com arroz branco soltinho, couve refogada no alho, farofa crocante e gomos de laranja para refrescar o paladar. Sabor profundo, defumado e reconfortante — o prato-símbolo do Brasil.",
+        en: "Black beans slow-cooked with pork ribs, paio and smoked sausage. Served with fluffy white rice, garlic-sautéed collard greens, crunchy farofa and orange wedges to brighten the palate. Deep, smoky and comforting — Brazil's iconic dish."
+      } },
+    { id: "stroganoff", img: IMG.stroganoff, price: 16.9, popular: true,
       name: { pt: "Strogonoff de Carne", en: "Beef Stroganoff" },
-      desc: { pt: "Tiras de carne ao molho cremoso, arroz branco e batata palha.", en: "Beef strips in creamy sauce, white rice and shoestring potatoes." } },
-    { id: "bife-cavalo", img: IMG.bifeCavalo, price: 17.5,
-      name: { pt: "Bife à Cavalo", en: "Bife à Cavalo" },
-      desc: { pt: "Bife de contrafilé com ovo, arroz, feijão e batata frita.", en: "Sirloin steak topped with egg, rice, beans and fries." } },
+      desc: {
+        pt: "Tirinhas de filé mignon refogadas com cebola, ketchup, mostarda Dijon e creme de leite fresco. Servido com arroz branco e batata palha crocante. Cremoso, levemente adocicado e com notas suaves de páprica — a versão brasileira que conquistou o mundo.",
+        en: "Tender filet mignon strips sautéed with onion, ketchup, Dijon mustard and fresh cream. Served with white rice and crispy shoestring potatoes. Creamy, slightly sweet with subtle paprika notes — the Brazilian twist on a global classic."
+      } },
+    { id: "stroganoff-frango", img: IMG.nhoque, price: 15.9,
+      name: { pt: "Strogonoff de Frango", en: "Chicken Stroganoff" },
+      desc: {
+        pt: "Peito de frango em iscas douradas no molho cremoso de cogumelos frescos, cebola, tomate e um toque de conhaque. Acompanha arroz branco e batata palha. Mais leve que o de carne, porém igualmente cremoso, perfumado e cheio de sabor.",
+        en: "Golden chicken strips in a creamy sauce of fresh mushrooms, onion, tomato and a splash of cognac. Served with white rice and crispy shoestring potatoes. Lighter than the beef version, yet just as creamy, fragrant and full of flavor."
+      } },
     { id: "rabo-boi", img: IMG.rabo, price: 19.9, popular: true,
-      name: { pt: "Rabo de Boi com Agrião", en: "Oxtail with Watercress" },
-      desc: { pt: "Cozido lento de rabo com agrião fresco, arroz e angu.", en: "Slow-cooked oxtail with fresh watercress, rice and polenta." } },
-    { id: "nhoque", img: IMG.nhoque, price: 15.9,
-      name: { pt: "Nhoque com Frango", en: "Gnocchi with Chicken" },
-      desc: { pt: "Nhoque artesanal ao sugo com strogonoff de frango.", en: "Handmade gnocchi in tomato sauce with chicken stroganoff." } },
+      name: { pt: "Rabada com Agrião", en: "Oxtail Stew with Watercress" },
+      desc: {
+        pt: "Rabo bovino cozido por horas até ficar macio que desfia no garfo, em molho rico de tomate, alho e ervas frescas. Servida sobre angu cremoso de milho com agrião fresquinho por cima. Sabor intenso, encorpado e marcante — almoço de domingo de mineiro.",
+        en: "Oxtail slow-cooked for hours until fork-tender, in a rich sauce of tomato, garlic and fresh herbs. Served over creamy cornmeal polenta with fresh watercress on top. Deep, hearty and unforgettable — the Mineiro Sunday lunch."
+      } },
+    { id: "bife-cavalo", img: IMG.bifeCavalo, price: 17.5,
+      name: { pt: "Bife à Cavalo", en: "Bife à Cavalo (Steak with Egg)" },
+      desc: {
+        pt: "Contrafilé suculento grelhado na chapa, finalizado com ovo frito de gema mole por cima — daí o nome 'a cavalo'. Acompanha arroz branco, feijão carioca caldoso, batata frita crocante e vinagrete fresco. Generoso, suculento e o queridinho do almoço brasileiro.",
+        en: "Juicy sirloin steak grilled on the flat-top, crowned with a runny-yolk fried egg — hence 'on horseback'. Served with white rice, brothy pinto beans, crispy fries and fresh tomato vinaigrette. Generous, juicy and the everyday Brazilian favorite."
+      } },
   ],
   snacks: [
     { id: "pao-queijo", img: IMG.paodequeijo, price: 3.5, popular: true,
