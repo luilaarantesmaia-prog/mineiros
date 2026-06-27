@@ -1,0 +1,28 @@
+{
+  "summary": "Verified the feijoada main dish image URL swap on /menu mains tab. All 4 explicit acceptance criteria from the review_request pass: card visible with new gflydokf_... customer-assets URL, image loads (naturalWidth=1200, no 404s), no JS console errors, and add-to-cart still produces the correct cart-item-feijoada with cart-total $21.17 (18.90 * 1.12 GST/PST).",
+  "tested_scope": ["frontend"],
+  "passed": [
+    "/menu -> menu-tab-mains -> menu-card-feijoada is visible",
+    "menu-card-feijoada <img> src exactly equals 'https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/gflydokf_Tratamento%20Profissional%20da%20Foto%20%287%29.jpg'",
+    "Image loads successfully (naturalWidth=1200, no 4xx/5xx network failures observed)",
+    "No JavaScript console errors on /menu (only React DevTools info log)",
+    "add-to-cart-feijoada opens cart, cart-item-feijoada appears, cart-total = '$21.17' (matches 18.90 + 12% tax)"
+  ],
+  "failed": [],
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "action_items": [],
+  "critical_code_review_comments": [],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A (frontend-only request)", "frontend": "100%"},
+  "test_credentials": "N/A",
+  "seed_data_creation": "None",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Feijoada image swap complete and verified live. menu.js IMG.feijoada now points to gflydokf_... customer-assets URL. Cart math: 18.90 * 1.12 = 21.17. No regressions observed on /menu mains tab.",
+  "rca of the issue": "N/A — single image URL swap, no defects found."
+}
