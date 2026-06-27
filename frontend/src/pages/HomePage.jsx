@@ -28,8 +28,8 @@ const Hero = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-[#1B4332] via-[#2D6A4F]/85 to-[#2D6A4F]/40" />
         <div className="absolute inset-0 mn-grain opacity-40" />
       </div>
-      <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-24 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:py-32 lg:px-8">
-        <div className="lg:col-span-7 text-[#FDF6EC] mn-fade-up">
+      <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:py-32 lg:px-8">
+        <div className="max-w-3xl text-[#FDF6EC] mn-fade-up">
           <div className="flex flex-wrap items-center gap-3">
             <GoogleRatingBadge dark />
             <span className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 font-ui text-[11px] font-bold uppercase tracking-[0.18em]">
@@ -60,22 +60,6 @@ const Hero = () => {
             >
               {t.hero.ctaMenu}
             </Link>
-          </div>
-        </div>
-        <div className="lg:col-span-5 flex items-end justify-end">
-          <div className="hidden lg:flex flex-col gap-3 rounded-3xl border border-white/15 bg-white/10 p-5 backdrop-blur-xl mn-fade-up">
-            <p className="font-ui text-[11px] font-bold uppercase tracking-[0.2em] text-[#F4A261]">
-              Hoje no Buffet · Today
-            </p>
-            <ul className="space-y-2 font-display text-lg text-white">
-              <li>· Feijoada Completa</li>
-              <li>· Picanha na Chapa</li>
-              <li>· Rabo de Boi com Agrião</li>
-              <li>· Pão de Queijo fresquinho</li>
-            </ul>
-            <p className="mt-2 font-ui text-[10px] uppercase tracking-[0.2em] text-white/60">
-              {t.common.perKilo} · à la carte · delivery
-            </p>
           </div>
         </div>
       </div>
