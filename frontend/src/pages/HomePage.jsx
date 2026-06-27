@@ -22,7 +22,7 @@ const HERO_SLIDES = [
 const STORY_IMG =
   "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/6uaqse5f_Tratamento%20Profissional%20da%20Foto.jpg";
 const GROCERY_IMG =
-  "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=80";
+  "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/mpzxzc7g_IMG_9713.JPG";
 
 const HeroCarousel = () => {
   const [active, setActive] = useState(0);
