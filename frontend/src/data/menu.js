@@ -4,7 +4,7 @@ const IMG = {
   picanha: "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80",
   stroganoff: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
   bifeCavalo: "https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=900&q=80",
-  rabo: "https://images.unsplash.com/photo-1604908554007-9eb0ad99d8a0?auto=format&fit=crop&w=900&q=80",
+  rabo: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/r9rzi4h4_Tratamento%20Profissional%20da%20Foto%20%282%29.jpg",
   nhoque: "https://images.unsplash.com/photo-1587740908075-9e245311c01a?auto=format&fit=crop&w=900&q=80",
   coxinha: "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=900&q=80",
   paodequeijo: "https://images.unsplash.com/photo-1559141680-d0bd7bc5af84?auto=format&fit=crop&w=900&q=80",
