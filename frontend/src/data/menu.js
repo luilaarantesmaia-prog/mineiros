@@ -1,6 +1,6 @@
 // Menu data. Bilingual names + descriptions, CAD prices (placeholder pricing until client confirms).
 const IMG = {
-  feijoada: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=900&q=80",
+  feijoada: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/0p7wddjo_IMG_9929%20%281%29.JPG",
   picanha: "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80",
   stroganoff: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
   bifeCavalo: "https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=900&q=80",
