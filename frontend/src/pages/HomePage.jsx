@@ -13,12 +13,10 @@ import {
 } from "../components/ui/tabs";
 
 const HERO_SLIDES = [
-  { src: "https://images.unsplash.com/photo-1604908554007-9eb0ad99d8a0?auto=format&fit=crop&w=1800&q=80", alt: "Rabo de Boi" },
-  { src: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=1800&q=80", alt: "Feijoada" },
-  { src: "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1800&q=80", alt: "Picanha" },
-  { src: "https://images.unsplash.com/photo-1559141680-d0bd7bc5af84?auto=format&fit=crop&w=1800&q=80", alt: "Pão de Queijo" },
-  { src: "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=1800&q=80", alt: "Coxinha" },
-  { src: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1800&q=80", alt: "Pudim" },
+  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/zmcrivof_IMG_5176%20Small.jpeg", alt: "Feijoada Mineiros" },
+  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/xo1xzbpo_IMG_5221%20Small.jpeg", alt: "Coxinha & Kibe com Guaraná" },
+  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/8ouf0532_IMG_9074%20%281%29%20Small.jpeg", alt: "Mesa de pratos brasileiros" },
+  { src: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/suj0lkxt_IMG_9839%20Small.jpeg", alt: "Salgadinhos artesanais" },
 ];
 
 const STORY_IMG =
