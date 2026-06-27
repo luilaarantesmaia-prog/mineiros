@@ -60,7 +60,7 @@ export const translations = {
     },
     story: {
       eyebrow: "Nossa História",
-      title: "De Minas Gerais para Burnaby.",
+      title: "De Minas Gerais para a British Columbia.",
       body: "Tudo começou na cozinha da nossa avó, em uma pequena cidade no interior de Minas. Trouxemos as receitas, o tempero e o jeitinho mineiro de receber para o Canadá. Cada prato é uma lembrança, uma história e um convite para sentar à nossa mesa.",
       cta: "Conheça nossa jornada",
     },
