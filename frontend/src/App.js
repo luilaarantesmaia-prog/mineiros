@@ -6,6 +6,7 @@ import { CartProvider } from "./cart/CartContext";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
 import { CartDrawer } from "./components/CartDrawer";
+import { ScrollToTop } from "./components/ScrollToTop";
 import { HomePage } from "./pages/HomePage";
 import { MenuPage } from "./pages/MenuPage";
 import { CateringPage } from "./pages/CateringPage";
@@ -19,6 +20,7 @@ function App() {
       <LangProvider>
         <CartProvider>
           <BrowserRouter>
+            <ScrollToTop />
             <Header />
             <div className="flex-1">
               <Routes>
