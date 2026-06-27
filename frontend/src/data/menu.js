@@ -5,7 +5,7 @@ const IMG = {
   stroganoff: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
   bifeCavalo: "https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=900&q=80",
   rabo: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/r9rzi4h4_Tratamento%20Profissional%20da%20Foto%20%282%29.jpg",
-  nhoque: "https://images.unsplash.com/photo-1587740908075-9e245311c01a?auto=format&fit=crop&w=900&q=80",
+  nhoque: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/3yj47pqe_Tratamento%20Profissional%20da%20Foto%20%284%29.jpg",
   coxinha: "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=900&q=80",
   paodequeijo: "https://images.unsplash.com/photo-1559141680-d0bd7bc5af84?auto=format&fit=crop&w=900&q=80",
   risoles: "https://images.unsplash.com/photo-1601001815853-3835274403b3?auto=format&fit=crop&w=900&q=80",
