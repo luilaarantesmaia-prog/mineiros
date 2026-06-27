@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Truck, ChefHat, Scale } from "lucide-react";
+import { ArrowRight, Truck, ChefHat, Utensils, Wallet } from "lucide-react";
 import { useLang } from "../i18n/LangContext";
 import { GoogleRatingBadge } from "../components/GoogleRatingBadge";
 import { MenuCard } from "../components/MenuCard";
@@ -86,9 +86,9 @@ const Hero = () => {
 const Buffet = () => {
   const { t } = useLang();
   const steps = [
-    { icon: ChefHat, title: t.buffet.step1Title, body: t.buffet.step1 },
-    { icon: Scale,   title: t.buffet.step2Title, body: t.buffet.step2 },
-    { icon: Truck,   title: t.buffet.step3Title, body: t.buffet.step3 },
+    { icon: ChefHat,  title: t.buffet.step1Title, body: t.buffet.step1 },
+    { icon: Utensils, title: t.buffet.step2Title, body: t.buffet.step2 },
+    { icon: Wallet,   title: t.buffet.step3Title, body: t.buffet.step3 },
   ];
   return (
     <section id="buffet" data-testid="home-buffet" className="bg-[#FDF6EC] mn-grain">
@@ -277,10 +277,10 @@ export const HomePage = () => {
   return (
     <main data-testid="page-home">
       <Hero />
-      <Buffet />
       <HighlightsTabs />
       <Grocery />
       <Delivery />
+      <Buffet />
       <StorySnippet />
     </main>
   );
