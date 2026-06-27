@@ -43,7 +43,7 @@ export const MENU = {
         en: "Golden chicken strips in a creamy sauce of fresh mushrooms, onion, tomato and a splash of cognac. Served with white rice and crispy shoestring potatoes. Lighter than the beef version, yet just as creamy, fragrant and full of flavor."
       } },
     { id: "rabo-boi", img: IMG.rabo, price: 19.9, popular: true,
-      name: { pt: "Rabada com Agrião", en: "Oxtail Stew with Watercress" },
+      name: { pt: "Rabada", en: "Rabada (Oxtail Stew)" },
       desc: {
         pt: "Rabo bovino cozido por horas até ficar macio que desfia no garfo, em molho rico de tomate, alho e ervas frescas. Servida sobre angu cremoso de milho com agrião fresquinho por cima. Sabor intenso, encorpado e marcante — almoço de domingo de mineiro.",
         en: "Oxtail slow-cooked for hours until fork-tender, in a rich sauce of tomato, garlic and fresh herbs. Served over creamy cornmeal polenta with fresh watercress on top. Deep, hearty and unforgettable — the Mineiro Sunday lunch."
