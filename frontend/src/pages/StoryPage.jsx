@@ -2,7 +2,7 @@ import React from "react";
 import { useLang } from "../i18n/LangContext";
 import { GoogleRatingBadge } from "../components/GoogleRatingBadge";
 
-const IMG1 = "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80";
+const IMG1 = "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/6uaqse5f_Tratamento%20Profissional%20da%20Foto.jpg";
 const IMG2 = "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80";
 const IMG3 = "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80";
 
