@@ -20,6 +20,7 @@ const IMG = {
   sucoLaranja: "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=80",
   cafe: "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=900&q=80",
   sucoCaju: "https://images.unsplash.com/photo-1546170758-d4d6260c0fc0?auto=format&fit=crop&w=900&q=80",
+  miniChurros: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/gm1yizgw_Tratamento%20Profissional%20da%20Foto%20%283%29.jpg",
 };
 
 export const MENU = {
@@ -88,6 +89,12 @@ export const MENU = {
     { id: "bolo-cenoura", img: IMG.boloCenoura, price: 4.5,
       name: { pt: "Bolo de Cenoura com Chocolate", en: "Carrot Cake w/ Chocolate" },
       desc: { pt: "Fatia generosa do bolo brasileiro favorito.", en: "Generous slice of the Brazilian favorite." } },
+    { id: "mini-churros", img: IMG.miniChurros, price: 7.5, popular: true,
+      name: { pt: "Mini Churros (6 un)", en: "Mini Churros (6 pcs)" },
+      desc: {
+        pt: "Seis mini churros fritos na hora, polvilhados com açúcar e canela. Crocantes por fora, macios por dentro — a sobremesa perfeita pra fechar a refeição.",
+        en: "Six mini churros fried to order, dusted with cinnamon sugar. Crispy on the outside, soft on the inside — the perfect way to close the meal."
+      } },
   ],
   drinks: [
     { id: "guarana", img: IMG.guarana, price: 3.5, popular: true,

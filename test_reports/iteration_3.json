@@ -1,0 +1,43 @@
+{
+  "summary": "Verified the new dessert item 'Mini Churros (6 un)' on /menu desserts tab. All explicit acceptance criteria from the review_request pass: card renders with correct PT/EN names, real customer-assets photo loads, add-to-cart triggers cart drawer with cart-item-mini-churros and $8.40 total (7.50 + 12% tax), all 5 desserts (pudim, brigadeiro, mousse-maracuja, bolo-cenoura, mini-churros) render, and no JS console errors. One scope gap found vs. problem statement wording.",
+  "tested_scope": ["frontend"],
+  "passed": [
+    "/menu -> menu-tab-desserts shows menu-card-mini-churros (PT name = 'Mini Churros (6 un)')",
+    "Image src is the real customer-assets.emergentagent.com URL (gm1yizgw_...jpg)",
+    "All 5 dessert cards render: pudim, brigadeiro, mousse-maracuja, bolo-cenoura, mini-churros",
+    "add-to-cart-mini-churros opens cart drawer; cart-item-mini-churros visible; cart-total = '$8.40' (matches 7.50 * 1.12 tax)",
+    "Language toggle PT -> EN flips card name to 'Mini Churros (6 pcs)'",
+    "MOST POPULAR badge shown on mini-churros (popular: true)",
+    "No JS console errors on /menu or /"
+  ],
+  "failed": [],
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "scope_gap": [
+    {
+      "area": "HomePage highlights desserts tab",
+      "issue": "Problem statement says item should appear on '/menu page and the home highlights tabs', but home-menu-highlights uses MENU.desserts.slice(0, 3) so mini-churros (index 4) is NOT shown on the home desserts tab. Verified at https://briefing-web-tool.preview.emergentagent.com/ -> tab-desserts: only pudim, brigadeiro, mousse-maracuja render.",
+      "evidence": "/app/frontend/src/pages/HomePage.jsx line 149: { k: 'desserts', items: MENU.desserts.slice(0, 3) }. Live test confirmed only 3 cards.",
+      "priority": "MEDIUM",
+      "note": "This was not in the explicit test list in features_or_bugs_to_test (which only references /menu), but it contradicts the problem statement wording. Two possible fixes: (a) move mini-churros to a position within the first 3 in /app/frontend/src/data/menu.js desserts array (it is flagged popular:true), or (b) increase slice to .slice(0, 4) or prefer popular items in HomePage.jsx."
+    }
+  ],
+  "action_items": [
+    "Decide whether mini-churros must also appear in the Home highlights desserts tab. If yes, either reorder desserts so it falls within the first 3 (since it's popular), or change the slice/selection logic in /app/frontend/src/pages/HomePage.jsx (line 149) to surface popular items."
+  ],
+  "critical_code_review_comments": [
+    "HomePage highlights silently caps each category to 3 via slice(0, 3). When new items are added (like mini-churros), they will silently not appear on the homepage. Consider surfacing items where popular === true regardless of array position."
+  ],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A (frontend-only request)", "frontend": "100% on explicit tests; 1 scope gap vs problem statement text"},
+  "test_credentials": "N/A",
+  "seed_data_creation": "None",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Mini Churros dessert is fully functional on /menu desserts tab (PT & EN), add-to-cart works, tax math 12% verified ($7.50 -> $8.40 total). The only outstanding item is whether to make it visible on the Home highlights desserts tab (currently capped at first 3 desserts via slice).",
+  "rca of the issue": "HomePage menu-highlights component (Menu) renders MENU.desserts.slice(0, 3). mini-churros is the 5th entry in desserts array so it is excluded from the home highlights, even though it is marked popular:true. /menu page renders the full desserts array so the item is correctly visible there."
+}
