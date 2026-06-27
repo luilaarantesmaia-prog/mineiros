@@ -138,7 +138,7 @@ export const translations = {
     rating: { label: "Google Rating", reviews: "reviews" },
     hero: {
       kicker: "Authentic Minas Gerais cuisine in Burnaby",
-      title: "A taste of Minas Gerais on your plate.",
+      title: "A taste of Minas Gerais, just next to Vancouver",
       subtitle: "By-size buffet, à la carte, Brazilian market and delivery — handcrafted with love since 2018.",
       ctaOrder: "Order Online",
       ctaMenu: "View Menu",
