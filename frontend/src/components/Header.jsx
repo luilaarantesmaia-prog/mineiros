@@ -11,10 +11,17 @@ import {
   DropdownMenuTrigger,
 } from "../components/ui/dropdown-menu";
 
+const LOGO_MARK = "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/2wv7iark_Assets%20%20Mineiros%20%284%29.png";
+
 const Logo = () => (
   <Link to="/" data-testid="logo-home-link" className="flex items-center gap-2 group">
-    <span className="relative inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#2D6A4F] text-[#FDF6EC] font-display text-xl font-bold mn-shadow-card">
-      M
+    <span className="relative inline-flex h-11 w-11 items-center justify-center overflow-hidden rounded-full bg-[#2D6A4F] mn-shadow-card">
+      <img
+        src={LOGO_MARK}
+        alt="Mineiros logo"
+        className="h-9 w-9 object-contain"
+        style={{ mixBlendMode: "screen" }}
+      />
       <span className="absolute -bottom-1 -right-1 h-3 w-3 rounded-full bg-[#F4A261] border-2 border-[#FDF6EC]" />
     </span>
     <div className="leading-tight">

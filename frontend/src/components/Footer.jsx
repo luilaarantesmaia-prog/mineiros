@@ -11,7 +11,14 @@ export const Footer = () => {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-4 lg:px-8">
         <div className="lg:col-span-2">
           <div className="flex items-center gap-3">
-            <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-[#F4A261] text-[#2D6A4F] font-display text-2xl font-bold">M</span>
+            <span className="relative inline-flex h-12 w-12 items-center justify-center overflow-hidden rounded-full bg-[#F4A261]">
+              <img
+                src="https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/2wv7iark_Assets%20%20Mineiros%20%284%29.png"
+                alt="Mineiros logo"
+                className="h-10 w-10 object-contain"
+                style={{ mixBlendMode: "screen" }}
+              />
+            </span>
             <div>
               <div className="font-display text-2xl font-bold">Mineiros Brazilian Bistro</div>
               <div className="font-ui text-[11px] uppercase tracking-[0.2em] text-[#FDF6EC]/70">{t.footer.tagline}</div>
