@@ -2,7 +2,7 @@
 const IMG = {
   feijoada: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/0p7wddjo_IMG_9929%20%281%29.JPG",
   picanha: "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80",
-  stroganoff: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+  stroganoff: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/v2km38c5_Tratamento%20Profissional%20da%20Foto%20%286%29.jpg",
   bifeCavalo: "https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&w=900&q=80",
   rabo: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/r9rzi4h4_Tratamento%20Profissional%20da%20Foto%20%282%29.jpg",
   nhoque: "https://customer-assets.emergentagent.com/job_briefing-web-tool/artifacts/3yj47pqe_Tratamento%20Profissional%20da%20Foto%20%284%29.jpg",
