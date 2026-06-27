@@ -1,0 +1,165 @@
+{
+  "theme": "light",
+  "archetype": "1_organic_and_earthy",
+  "brand_name": "Mineiros Brazilian Bistro",
+  "colors": {
+    "primary": {
+      "hex": "#2D6A4F",
+      "name": "Verde Minas",
+      "usage": "Headers, Hero overlays, Main structural sections, Footer background. Provides a grounded, authentic feel."
+    },
+    "accent": {
+      "hex": "#F4A261",
+      "name": "Amarelo Quente",
+      "usage": "Primary CTAs (Add to Cart, Checkout, Order Now), 'Most Popular' badges, active tab states, and highlight borders."
+    },
+    "background": {
+      "hex": "#FDF6EC",
+      "name": "Creme Manteiga",
+      "usage": "Main page background. Brings warmth, resembling a traditional Brazilian kitchen or farmhouse setting."
+    },
+    "text_primary": {
+      "hex": "#6B3A2A",
+      "name": "Marrom Terroso",
+      "usage": "Secondary text, body paragraphs, and subtle borders. High contrast against Creme Manteiga but softer than pure black."
+    },
+    "surface": {
+      "hex": "#FFFFFF",
+      "name": "Branco Limpo",
+      "usage": "Menu cards, Cart drawer background, Form inputs, and Floating nav backgrounds to ensure legibility."
+    }
+  },
+  "typography": {
+    "headings": {
+      "family": "Playfair Display",
+      "style": "Elegant, earthy, rustic but refined. Use for H1, H2, and H3.",
+      "weights": ["400", "600", "700"],
+      "classes": "font-serif tracking-tight text-[#2D6A4F]"
+    },
+    "body": {
+      "family": "Lato",
+      "style": "Clean, modern, and highly legible for menus and paragraphs.",
+      "weights": ["400", "700"],
+      "classes": "font-sans leading-relaxed text-[#6B3A2A]"
+    },
+    "badges_and_ui": {
+      "family": "Montserrat",
+      "style": "Bold, punchy. Use for 'Por Kilo', 'Most Popular', Prices, and UI buttons.",
+      "weights": ["600", "700", "800"],
+      "classes": "font-sans font-bold uppercase tracking-wider"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing (E1 Standard). Use p-8 to p-16 for section padding to allow the rich colors and food imagery to breathe. Never cramp the menu items.",
+    "container_width": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "grids": {
+      "hero": "Asymmetrical bento grid or large pure image with a left-aligned typography block. E.g., md:grid-cols-12, where text spans 5 cols and images span 7 cols.",
+      "menu": "CSS Grid: grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8. Menu cards must stretch h-full."
+    },
+    "border_radius": "Subtle roundness. Use rounded-xl or rounded-2xl for cards and buttons. Avoid sharp brutalist corners for this warm brand."
+  },
+  "components": {
+    "navigation": {
+      "type": "Sticky Header",
+      "background": "bg-[#FDF6EC]/90 backdrop-blur-xl border-b border-[#6B3A2A]/10",
+      "elements": [
+        "Logo (Left)",
+        "Desktop Links (Center): Menu, Buffet, Grocery, Catering, Our Story",
+        "Actions (Right): PT/EN Toggle, Cart Icon with Badge"
+      ]
+    },
+    "hero": {
+      "style": "Immersive and appetizing.",
+      "overlay": "Gradient overlay from #2D6A4F/80 to transparent, allowing the text to be perfectly readable while showing the food feast.",
+      "badges": "Include a prominent '4.9 ★ Google Rating' badge near the H1 to establish immediate trust."
+    },
+    "menu_card": {
+      "background": "bg-[#FFFFFF]",
+      "shadow": "shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)]",
+      "transition": "transition-all duration-300 hover:-translate-y-1",
+      "layout": "Flex column. Top: Image (h-48 object-cover rounded-t-xl). Body: Title (Playfair), Description (Lato text-sm), Price (Montserrat text-lg). Bottom: 'Add to Cart' button (bg-[#F4A261] hover:bg-[#e09150]).",
+      "badges": "Absolute positioned 'Most Popular' tag on top-right of image (bg-[#F4A261] text-white text-xs px-2 py-1 rounded-bl-lg rounded-tr-xl font-bold)."
+    },
+    "shopping_cart_drawer": {
+      "position": "Fixed Right",
+      "background": "bg-[#FFFFFF]",
+      "shadow": "shadow-2xl",
+      "header": "Title 'Seu Pedido / Your Order', Close button.",
+      "body": "Scrollable list of items, quantity toggles, price.",
+      "footer": "Subtotal, Tax, Total, and massive 'Checkout via Clover' button (bg-[#2D6A4F] text-white hover:bg-[#1b4331] w-full py-4 rounded-xl font-bold text-lg)."
+    },
+    "buttons": {
+      "primary": "bg-[#F4A261] text-white hover:bg-[#e09150] rounded-xl px-6 py-3 font-bold uppercase tracking-wide transition-colors",
+      "secondary": "bg-transparent border-2 border-[#2D6A4F] text-[#2D6A4F] hover:bg-[#2D6A4F] hover:text-white rounded-xl px-6 py-3 font-bold uppercase tracking-wide transition-colors"
+    }
+  },
+  "pages": {
+    "home": [
+      {
+        "section": "Hero",
+        "content": "H1: 'A Taste of Minas Gerais in Burnaby'. Sub: Authentic Brazilian Buffet & Market. CTA: 'Order Online' & 'View Menu'. Google Badge.",
+        "image": "Brazilian food feast"
+      },
+      {
+        "section": "Buffet Explanation",
+        "content": "How our 'Por Kilo' self-service works. 3 steps: Grab a plate, fill it up, weigh and pay. Visual icons or 3-column layout."
+      },
+      {
+        "section": "Menu Highlights",
+        "content": "Tabs: Mains, Salgadinhos (Snacks), Desserts, Drinks. Display top 3 items per category. Direct 'Add to cart' functionality."
+      },
+      {
+        "section": "Grocery / Retail",
+        "content": "Highlight imported Brazilian goods (Guaraná, Farofa, Tapioca). Image of shelves. Link to full grocery list."
+      },
+      {
+        "section": "Delivery Partners",
+        "content": "Logos of Uber Eats, SkipTheDishes, DoorDash. Minimalist banner."
+      },
+      {
+        "section": "Our Story",
+        "content": "Image + Text block. Family journey from Minas to Canada. Highlighting authenticity and community."
+      },
+      {
+        "section": "Catering Lead Form",
+        "content": "Highlight party packages. 3-step inquiry. Form inputs: Name, Email, Date, Guest Count, Message. 48hr notice warning."
+      },
+      {
+        "section": "Footer",
+        "content": "Dark background (#2D6A4F). Address, Google Maps Embed, Hours, Contact Info, IG Feed Mock, Bilingual Toggle."
+      }
+    ]
+  },
+  "images": {
+    "hero_feast": {
+      "url": "https://images.unsplash.com/photo-1650855543392-44edbd4e03cf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxicmF6aWxpYW4lMjBmb29kJTIwZmVhc3R8ZW58MHx8fHwxNzgyNTI5ODE4fDA&ixlib=rb-4.1.0&q=85",
+      "description": "A table filled with Brazilian food, perfect for the hero background."
+    },
+    "buffet_station": {
+      "url": "https://images.unsplash.com/photo-1660120447916-123439b05c40?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHxyZXN0YXVyYW50JTIwYnVmZmV0fGVufDB8fHx8MTc4MjUyOTgxOHww&ixlib=rb-4.1.0&q=85",
+      "description": "Restaurant buffet station for the 'Por Kilo' explanation section."
+    },
+    "cheese_bread_snack": {
+      "url": "https://images.unsplash.com/photo-1559141680-d0bd7bc5af84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxjaGVlc2UlMjBicmVhZHxlbnwwfHx8fDE3ODI1Mjk4MTh8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Pão de Queijo placeholder for the Menu Highlights (Salgadinhos)."
+    },
+    "grocery_shelves": {
+      "url": "https://images.unsplash.com/photo-1670684684445-a4504dca0bbc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzV8MHwxfHNlYXJjaHwxfHxncm9jZXJ5JTIwc3RvcmUlMjBzaGVsZnxlbnwwfHx8fDE3ODI1Mjk4MTh8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Grocery store aisle for the Brazilian Market section."
+    },
+    "google_rating_badge": {
+      "url": "https://images.unsplash.com/photo-1662947190722-5d272f82a526?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHxnb29nbGUlMjBsb2dvfGVufDB8fHx8MTc4MjQ2NDQ5MXww&ixlib=rb-4.1.0&q=85",
+      "description": "Google logo to be used inside a custom 4.9 Star Rating badge component."
+    }
+  },
+  "instructions_to_main_agent": [
+    "CRITICAL: Do not deviate from the specified brand colors. #2D6A4F and #F4A261 are exact client requirements.",
+    "CRITICAL: All interactive elements (buttons, inputs, links, cart toggles, language toggles, tabs) MUST have a `data-testid` attribute in kebab-case. E.g., `data-testid=\"add-to-cart-button\"`.",
+    "Use Shadcn UI components for complex interactions like the Cart Drawer (Sheet), Language Dropdown (Dropdown Menu), and Tabs (Tabs) but style them strictly to match the organic, warm theme.",
+    "Do not use dark mode. The entire site is locked to Light Mode (Organic & Earthy).",
+    "Headings must strictly use the Playfair Display font. Body text uses Lato. UI Badges and Prices use Montserrat.",
+    "Implement the shopping cart state managing local items and a mocked 'Checkout via Clover' button.",
+    "Use lucide-react for standard icons (cart, star, map-pin, phone, check).",
+    "Build out the actual structure using React, Tailwind CSS, and Shadcn UI as described. Rely ENTIRELY on the provided unsplash image URLs as placeholders."
+  ]
+}
